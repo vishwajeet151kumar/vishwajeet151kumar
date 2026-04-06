@@ -1,14 +1,13 @@
 # Vishwajeet Kumar
-### Senior Software Engineer · 5 Years of Experience
+### Senior Software Engineer · 6 Years of Experience
 
-📞 8610311590 · ✉️ vishwajeet8241@gmail.com · 📍 Saguna Mainpura, Danapur Cantt, Patna - 801503
 🌐 Languages: Hindi, English
 
 ---
 
 ## 👨‍💻 About Me
 
-Result-oriented and innovative Senior Software Engineer with 5 years of experience building enterprise-level applications. Easily communicates complex technical requirements to non-technical stakeholders. Strong leadership record spanning design and development across multiple domains using Java and Microservices.
+Result-oriented and innovative Senior Software Engineer with 6 years of experience building enterprise-level applications. Easily communicates complex technical requirements to non-technical stakeholders. Strong leadership record spanning design and development across multiple domains using Java and Microservices.
 
 Self-motivated, curious, and with a strong sense of ownership — I thrive on understanding business needs and delivering impactful results.
 
